@@ -132,7 +132,7 @@ in
           "niri"
           "hyprland"
           "sway"
-          "mangowc"
+          "mango"
           "miracle-wm"
           "labwc"
         ];
